@@ -1,0 +1,44 @@
+# --- Large artifacts (kept out of the repo; see models/README.md, data/README.md) ---
+models/
+data/
+# but keep the placeholder docs
+!models/README.md
+!data/README.md
+
+# Model / weight files anywhere
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Videos & extracted frames
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Secrets & agent I/O (never commit keys, scene images, or generated clips)
+.env
+agent/.env
+agent/media/
+media/
+*.jpg
+*.jpeg
+*.png
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# --- Misc ---
+.DS_Store
+.ipynb_checkpoints/
+*.log

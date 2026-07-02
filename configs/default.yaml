@@ -1,0 +1,25 @@
+# Video-to-Manipulation Pipeline Configuration (defaults)
+
+robot_type: ur3           # ur3 (14-dim) or g1 (16-dim)
+
+video:
+  fps: 3                  # Frames per second to sample from the input video
+  frame_width: 1280       # Frame width for coordinate normalization
+  frame_height: 720       # Frame height for coordinate normalization
+  duration_sec: 5         # Expected video duration
+
+model:
+  type: hgbr              # Model type: hgbr, rf, etr
+  random_state: 42
+  test_size: 0.10
+  use_augmentation: true
+
+paths:
+  model_path: models/ur3.joblib      # Trained regressor (.joblib)
+  yolo_weights: models/yolo_pose.pt  # Trained YOLO pose weights (.pt)
+  model_dir: models/
+  data_dir: data/
+  raw_video_dir: data/raw/
+  processed_video_dir: data/processed/
+
+device: cuda              # cuda or cpu (falls back to cpu automatically)

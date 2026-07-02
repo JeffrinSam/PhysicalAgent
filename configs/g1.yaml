@@ -1,0 +1,20 @@
+# Unitree G1 humanoid profile
+robot_type: g1            # 16-dim joint state, 5 keypoints/arm, 24 features
+
+video:
+  fps: 3
+  frame_width: 1280
+  frame_height: 720
+  duration_sec: 5
+
+model:
+  type: hgbr
+  random_state: 42
+  test_size: 0.10
+  use_augmentation: true
+
+paths:
+  model_path: models/g1.joblib
+  yolo_weights: models/yolo_pose_g1.pt
+
+device: cuda

@@ -1,0 +1,20 @@
+# UR3 bimanual arms profile
+robot_type: ur3           # 14-dim joint state, 7 keypoints/arm, 40 features
+
+video:
+  fps: 3
+  frame_width: 1280
+  frame_height: 720
+  duration_sec: 5
+
+model:
+  type: hgbr
+  random_state: 42
+  test_size: 0.10
+  use_augmentation: true
+
+paths:
+  model_path: models/ur3.joblib
+  yolo_weights: models/yolo_pose_ur3.pt
+
+device: cuda
